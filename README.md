@@ -1,4 +1,4 @@
-# Web-Page-Layout-Effectiveness-Evaluation# 🌐 Web Page Layout Effectiveness Evaluation
+## 🌐 Web Page Layout Effectiveness Evaluation
 
 ## 📌 Project Overview
 This project focuses on evaluating the **effectiveness of web page layouts** by analyzing how design choices impact user engagement, navigation, and conversion. A web page layout is more than just aesthetics — it directly influences how users interact with content, whether they stay on the site, and ultimately whether they complete desired actions (such as signing up, purchasing, or clicking through).
